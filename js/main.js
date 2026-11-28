@@ -162,8 +162,8 @@ void main() {
   };
 
   const LINKS = {
-    tel: "https://open.kakao.com/o/stojskvh",
-    kakao: "https://open.kakao.com/o/stojskvh",
+    tel: "https://vvd.im/ymtk",
+    kakao: "https://vvd.im/ymtk",
   };
 
   const root = document.documentElement;
