@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+  <defs>
+    <linearGradient id="tileA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A9B7F2"/>
+      <stop offset="1" stop-color="#6F80DA"/>
+    </linearGradient>
+    <linearGradient id="tileB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC56A"/>
+      <stop offset="0.55" stop-color="#FF9550"/>
+      <stop offset="1" stop-color="#F0602A"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0B0"/>
+      <stop offset="0.5" stop-color="#FFC94A"/>
+      <stop offset="1" stop-color="#F2A21E"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5B132"/>
+      <stop offset="1" stop-color="#D98A12"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-200%" width="180%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1A2238" flood-opacity="0.2"/></filter>
+  </defs>
+  <ellipse cx="164" cy="262" rx="104" ry="11" fill="#1A2238" opacity="0.18" filter="url(#blur)"/>
+  <g transform="rotate(-11 110 104)" filter="url(#lift)">
+    <rect x="52" y="46" width="118" height="118" rx="30" fill="url(#tileA)"/>
+    <rect x="52" y="46" width="118" height="118" rx="30" fill="url(#sheen)"/>
+    <path d="M98 82v46l40-23z" fill="#FFFFFF"/>
+  </g>
+  <g transform="rotate(7 196 150)" filter="url(#lift)">
+    <rect x="128" y="82" width="136" height="136" rx="34" fill="url(#tileB)"/>
+    <rect x="128" y="82" width="136" height="136" rx="34" fill="url(#sheen)"/>
+    <path d="M166 130h60c13 0 22 10 24 24l3 21c1 9-9 14-15 7l-12-13h-60l-12 13c-6 7-16 2-15-7l3-21c2-14 11-24 24-24z" fill="#FFFFFF"/>
+    <rect x="170" y="150" width="20" height="6" rx="3" fill="#F26A2E"/>
+    <rect x="177" y="143" width="6" height="20" rx="3" fill="#F26A2E"/>
+    <circle cx="213" cy="147" r="4.5" fill="#F26A2E"/>
+    <circle cx="224" cy="158" r="4.5" fill="#FFB938"/>
+  </g>
+  <g filter="url(#lift)">
+    <ellipse cx="98" cy="206" rx="38" ry="38" fill="url(#goldRim)"/>
+    <ellipse cx="98" cy="201" rx="38" ry="38" fill="url(#gold)"/>
+    <ellipse cx="98" cy="201" rx="28" ry="28" fill="none" stroke="#E8A220" stroke-width="2.5"/>
+    <path d="M74 186a30 30 0 0 1 32-14" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

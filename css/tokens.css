@@ -1,0 +1,215 @@
+/* Design tokens */
+
+:root {
+  /* Color */
+  --ink-900: #1A2238;
+  --ink-700: #3B4459;
+  --ink-500: #667085;
+  --ink-400: #8D95A5;
+  --ink-300: #A6ADBB;
+  --ink-200: #D8DCE4;
+  --ink-100: #ECEEF2;
+  --ink-50: #F5F6F8;
+  --white: #FFFFFF;
+  --bg-soft: #F6F3EE;
+  --night-900: #151B31;
+  --night-800: #232C48;
+  --night-700: #2E3857;
+  --dawn-700: #C4400F;
+  --dawn-600: #DC4E14;
+  --dawn-500: #F26A2E;
+  --dawn-400: #FF8F57;
+  --dawn-100: #FFE7D3;
+  --dawn-50: #FFF5EC;
+  --sun-400: #FFB938;
+  --sun-300: #FFD27A;
+  --sun-100: #FFF1D2;
+  --kakao: #FEE500;
+  --kakao-hover: #F2DA00;
+  --kakao-ink: #191919;
+  --kakao-deep: #3C1E1E;
+  --danger: #D92D20;
+  --danger-soft: #FEE4E2;
+  --ok: #0E7A55;
+  --ok-soft: #E1F4EB;
+
+  --color-bg: var(--white);
+  --color-fg: var(--ink-900);
+  --color-muted: var(--ink-500);
+  --color-accent: var(--dawn-500);
+  --color-accent-text: var(--dawn-700);
+  --color-accent-title: var(--dawn-600);
+
+  --on-dark: #FFFFFF;
+  --on-dark-2: rgba(255, 255, 255, 0.76);
+  --on-dark-3: rgba(255, 255, 255, 0.56);
+  --line-dark: rgba(255, 255, 255, 0.16);
+  --line-soft: rgba(26, 34, 56, 0.08);
+  --line-warm: rgba(242, 106, 46, 0.14);
+  --line-pass: rgba(26, 34, 56, 0.28);
+  --scrim: rgba(26, 34, 56, 0.45);
+  --ring: rgba(255, 255, 255, 0.28);
+  --fill-dark: rgba(255, 255, 255, 0.1);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-line: rgba(255, 255, 255, 0.72);
+  --glass-blur: blur(24px) saturate(1.4);
+  --glass-dark-bg: rgba(255, 255, 255, 0.14);
+  --glass-dark-line: rgba(255, 255, 255, 0.28);
+
+  /* Gradient */
+  --grad-sun: linear-gradient(180deg, #FFC24D 0%, #FF8F57 62%, #F26A2E 100%);
+  --grad-pass: linear-gradient(150deg, #FFC46B 0%, #FF9A5A 52%, #F26A2E 100%);
+  --grad-tile-dawn: linear-gradient(160deg, #FFEBD8 0%, #FFF7EF 58%, #FFFFFF 100%);
+  --grad-tile-night: linear-gradient(160deg, #1A2238 0%, #2E3857 100%);
+  --grad-sky: linear-gradient(180deg, #1A2238 0%, #343A62 38%, #A8596A 68%, #F39A63 86%, #FFC98A 100%);
+  --grad-hero-top: linear-gradient(180deg, rgba(20, 27, 51, 0.62) 0%, rgba(20, 27, 51, 0.18) 46%, rgba(20, 27, 51, 0) 100%);
+  --grad-mist: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.78) 62%, #FFFFFF 100%);
+  --glow-sun: radial-gradient(closest-side, rgba(255, 206, 140, 0.55), rgba(255, 206, 140, 0));
+  --sky: #F3CDD8;
+  --sky-top: #F5F0F7;
+  --btn-fill-kakao: #FFD400;
+  --grad-night: linear-gradient(180deg, #151B31 0%, #1E2746 56%, #2A3055 100%);
+  --glow-dawn: radial-gradient(62% 60% at 50% 122%, rgba(255, 143, 87, 0.58) 0%, rgba(255, 185, 56, 0.16) 46%, rgba(255, 185, 56, 0) 72%);
+  --sun-ring: rgba(255, 185, 56, 0.38);
+  --grad-title: linear-gradient(180deg, #E4550F 0%, #F26A2E 55%, #FF9440 100%);
+  --mist: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.5) 46%, rgba(255, 255, 255, 0.88) 78%, #FFFFFF 100%);
+  --veil: linear-gradient(90deg, rgba(255, 250, 247, 0.6) 0%, rgba(255, 250, 247, 0.34) 42%, rgba(255, 250, 247, 0) 68%);
+  --veil-flat: rgba(255, 250, 247, 0.4);
+  --scrim-sea: linear-gradient(180deg, rgba(12, 34, 52, 0.16) 0%, rgba(12, 34, 52, 0.64) 100%);
+  --scrim-flat: rgba(12, 34, 52, 0.5);
+  --line-sea: rgba(255, 255, 255, 0.36);
+  --scrim-photo: linear-gradient(90deg, rgba(12, 34, 52, 0.52) 0%, rgba(12, 34, 52, 0.26) 56%, rgba(12, 34, 52, 0.08) 100%);
+
+  /* Type */
+  --font-body: "Pretendard", -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --fw-heavy: 800;
+  --fw-bold: 700;
+  --fw-semibold: 600;
+  --fw-medium: 500;
+  --fw-regular: 400;
+  --fs-display: 54px; --lh-display: 1.24; --ls-display: -0.025em;
+  --fs-h1: 42px;      --lh-h1: 1.3;       --ls-h1: -0.025em;
+  --fs-h2: 32px;      --lh-h2: 1.32;      --ls-h2: -0.02em;
+  --fs-h3: 24px;      --lh-h3: 1.4;       --ls-h3: -0.015em;
+  --fs-lead: 20px;    --lh-lead: 1.6;     --ls-lead: -0.01em;
+  --fs-body: 17px;    --lh-body: 1.7;     --ls-body: -0.01em;
+  --fs-small: 14px;   --lh-small: 1.5;
+  --fs-label: 16px;   --lh-label: 1.4;
+  --fs-num: 52px;     --lh-num: 1;        --ls-num: -0.03em;
+  --fs-figure: 60px;
+  --fs-hero: 66px;
+
+  /* Space */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+  --sp-10: 128px;
+  --sp-11: 160px;
+  --sp-12: 200px;
+  --section-y: var(--sp-11);
+  --gap-label: var(--sp-4);
+  --gap-lead: var(--sp-5);
+  --gap-action: var(--sp-7);
+  --gap-link: var(--sp-5);
+  --gap-visual: var(--sp-9);
+  --gap-card: var(--sp-5);
+  --pad-panel: var(--sp-8);
+  --pad-tile: var(--sp-7);
+  --pad-card: var(--sp-6);
+
+  /* Width */
+  --container-narrow: 760px;
+  --container: 1200px;
+  --container-wide: 1440px;
+  --lead-max: 560px;
+  --gutter: 24px;
+  --header-h: 80px;
+  --logo-h: 42px;
+  --tap: 48px;
+  --btn-h: 60px;
+  --dock-h: 72px;
+
+  /* Radius */
+  --r-sm: 12px;
+  --r-md: 20px;
+  --r-lg: 32px;
+  --r-xl: 40px;
+  --r-pill: 999px;
+
+  /* Shadow */
+  --shadow-card: 0 12px 40px rgba(26, 34, 56, 0.08);
+  --shadow-float: 0 24px 64px rgba(26, 34, 56, 0.14);
+  --shadow-glass: 0 24px 64px rgba(26, 34, 56, 0.18);
+  --shadow-button: 0 2px 12px rgba(26, 34, 56, 0.12);
+  --shadow-thumb: 0 2px 8px rgba(26, 34, 56, 0.14);
+  --shadow-sun: 0 0 32px rgba(255, 185, 56, 0.55);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-text: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-heading: cubic-bezier(0.37, 0.31, 0, 1);
+  --dur-fast: 0.2s;
+  --dur-hover: 0.5s;
+  --dur-reveal: 0.5s;
+  --dur-slow: 1.2s;
+  --dur-rise: 2.2s;
+  --dur-roll: 0.9s;
+  --dur-scene: 1.6s;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  :root {
+    --fs-display: 46px;
+    --fs-h1: 36px;
+    --fs-h2: 28px;
+    --fs-figure: 52px;
+    --fs-hero: 54px;
+    --section-y: var(--sp-10);
+    --gap-visual: var(--sp-8);
+    --pad-panel: var(--sp-7);
+    --pad-tile: var(--sp-6);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  :root {
+    --fs-display: 32px; --lh-display: 1.28;
+    --fs-h1: 27px;
+    --fs-h2: 23px;
+    --fs-h3: 20px;
+    --fs-lead: 17px;
+    --fs-body: 16px;
+    --fs-label: 14px;
+    --fs-num: 38px;
+    --fs-figure: 48px;
+    --fs-hero: 33px;
+    --section-y: var(--sp-8);
+    --gap-label: var(--sp-3);
+    --gap-lead: var(--sp-4);
+    --gap-action: var(--sp-6);
+    --gap-link: var(--sp-4);
+    --gap-visual: var(--sp-7);
+    --gap-card: var(--sp-4);
+    --pad-panel: var(--sp-5);
+    --pad-tile: var(--sp-5);
+    --pad-card: var(--sp-5);
+    --gutter: 20px;
+    --header-h: 64px;
+    --logo-h: 32px;
+    --btn-h: 52px;
+    --r-md: 16px;
+    --r-lg: 20px;
+    --r-xl: 24px;
+  }
+}
